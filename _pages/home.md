@@ -57,7 +57,7 @@ feature_row4      :
     title         : "Network Engineer & President<br/> - Emerald Security LLC"
     excerpt       : >
       As the Network Engineer and Founder of Emerald Security, a leading Managed Services Provider (MSP) nestled in the picturesque town of Trinidad, California, my role integrates technical expertise, strategic vision, and entrepreneurial spirit. Charged with delivering state-of-the-art IT solutions and safeguarding the digital assets of our clients, I am at the forefront of innovation and excellence in the  rapidly evolving field of cybersecurity and network infrastructure.
-    url           : "/portfolio/emerald-security/"
+    url           : "https://emeraldsecurity.net"
     btn_label     : "Read More"
     btn_class     : "btn--primary"
 ---

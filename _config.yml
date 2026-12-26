@@ -38,7 +38,7 @@ baseurl: "" # the subpath of your site, e.g. /blog
 breadcrumbs: false # true, false (default)
 words_per_minute: 200
 enable_copy_code_button: true
-copyright: by *name. All rights reserved. # "copyright" name, defaults to site.title
+copyright: "Josh Madrone. All rights reserved" # "copyright" name, defaults to site.title
 copyright_url: # "copyright" URL, defaults to site.url
 #reCaptcha:
 #  siteKey                : # "6LdRBykTAAAAAFB46MnIu6ixuxwu9W1ihFF8G60Q"
@@ -50,7 +50,7 @@ bing_site_verification:
 
 # Social networking site's usernames
 linkedin_username: &linkedin "joshmadrone"
-facebook_username: &facebook "joshmadrone677"
+facebook_username: &facebook "joshmadrone707"
 twitter_username: &twitter "joshmadrone"
 github_username: &github "jmadrone"
 reddit_username: &reddit "jmadrone"
@@ -125,7 +125,7 @@ author:
       url: "https://joshmadrone.com"
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook-square"
-      url: "https://facebook.com/joshmadrone"
+      url: "https://facebook.com/joshmadrone707"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/jmadrone"
@@ -135,7 +135,7 @@ footer:
   links:
     - label: "Facebook"
       icon: "fab fa-fw fa-facebook-square"
-      url: "https://facebook.com/joshmadrone"
+      url: "https://facebook.com/joshmadrone707"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/jmadrone"
@@ -247,6 +247,7 @@ exclude:
   - _excluded/
   - .DS_Store
   - README
+  - bootstrap-resume.tgz # old copy containing a previous address and phone number
 
 keep_files:
   - .git
