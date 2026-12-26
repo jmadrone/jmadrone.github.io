@@ -247,6 +247,7 @@ exclude:
   - _excluded/
   - .DS_Store
   - README
+  - joshmadrone.com.tgz # old site build
 
 keep_files:
   - .git
