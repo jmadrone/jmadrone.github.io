@@ -32,7 +32,7 @@ email: josh@madrone.me
 #                            administrator, web developer and IT Guru
 description: &description "Josh Madrone is a network engineer, cloud architect, Linux, macOS, and Windows systems administrator, web developer and IT Guru."
 repository: "jmadrone/jmadrone.github.io"
-url: "https://jmadrone.github.io" #the base hostname & protocol for your site, e.g. https://example.github.io
+url: "https://joshmadrone.com" #the base hostname & protocol for your site, e.g. https://example.github.io
 baseurl: "" # the subpath of your site, e.g. /blog
 
 breadcrumbs: false # true, false (default)
@@ -247,7 +247,6 @@ exclude:
   - _excluded/
   - .DS_Store
   - README
-  - bootstrap-resume/
 
 keep_files:
   - .git
