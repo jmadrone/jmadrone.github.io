@@ -10,7 +10,7 @@ sidebar:
     image_alt: "logo"
     text: "Cloud Infrastructure Architect and Engineer"
   - title: "Responsibilities"
-    text: "Led the successful migration of a Microsoft Azure tenant to a new envronment, leveraging Azure Resource Manager Deployment Scripts to replicate the existing infrastructure while tailoring it to the project requirements."
+    text: "Led the successful migration of a Microsoft Azure tenant to a new environment, leveraging Azure Resource Manager Deployment Scripts to replicate the existing infrastructure while tailoring it to the project requirements."
 gallery:
   - url: /assets/images/microsoft-azure-logo.jpg
     image_path: /assets/images/microsoft-azure-logo.jpg

@@ -247,7 +247,6 @@ exclude:
   - _excluded/
   - .DS_Store
   - README
-  - bootstrap-resume.tgz # old copy containing a previous address and phone number
 
 keep_files:
   - .git
