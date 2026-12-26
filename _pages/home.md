@@ -46,7 +46,7 @@ feature_row3      :
     alt           : "Mattole Salmon Group logo"
     title         : "IT Administrator & Project Coordinator<br /> - Mattole Salmon Group"
     excerpt       : >
-      As the IT Administrator at the Mattole Salmon Group, a revered non-profit organization based in Petrolia, CA, I play a pivotal role in ensuring the seamless operation and optimization of our technological infrastructure. In this dynamic position, I spearheaded a transformative project that underscores our commitment to innovation and efficiency, the migration from an on-premises an all-cloud solution, leveraging the power of Amazon Web Services (AWS) and Microsoft Azure.
+      As the IT Administrator at the Mattole Salmon Group, a revered non-profit organization based in Petrolia, CA, I play a pivotal role in ensuring the seamless operation and optimization of our technological infrastructure. In this dynamic position, I spearheaded a transformative project that underscores our commitment to innovation and efficiency, the migration from an on-premises file server to an all-cloud solution, leveraging the power of Amazon Web Services (AWS) and Microsoft Azure.
 #      <small><a href="https://github.com/mmistakes/minimal-mistakes/releases/tag/4.26.1">Latest release v4.26.1</a></small>
     url           : "/portfolio/mattole-salmon-group/"
     btn_label     : "Read More"

@@ -8,7 +8,7 @@ I am currently working three (3) jobs, two of which are part-time, and the other
 ## Director of Infrastructure at Citation Compliance Inc
 
 Company: **[Citation Compliance Inc.](https://citationcompliance.com)**  
-Title: **Director of Infratructure**  
+Title: **Director of Infrastructure**  
 Dates: **March 2024 - Present**
 
 As the newly appointed Director of Infrastructure at Citation Compliance Inc., I am entrusted with a pivotal role in shaping the technological backbone of our Regulatory Compliance Management Software as a Service (SaaS) platform. In this dynamic position, I lead a dedicated team responsible for designing, implementing, and maintaining the robust infrastructure that supports our clients' compliance initiatives.
